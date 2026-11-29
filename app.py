@@ -487,7 +487,6 @@ if st.session_state.trade_df is not None and not st.session_state.trade_df.empty
             st.write("")
             st.write("")
             st.link_button("💳 1,980円でアクセスコードを入手する", "https://note.com/brisk_hare7077/n/naab5cefc30c6", use_container_width=True)
-
     if st.session_state.unlocked:
         st.success("✅ フル診断モード解除済み")
         st.subheader("2. 時間帯 × 曜日別「純損益ヒートマップ」")
