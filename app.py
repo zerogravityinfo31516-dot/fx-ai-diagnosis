@@ -473,7 +473,7 @@ if st.session_state.trade_df is not None and not st.session_state.trade_df.empty
 
         c_code, c_btn, c_link = st.columns([2, 1, 2])
         with c_code:
-            input_code = st.text_input("アクセスコードを入力", type="password", placeholder="例: FX2026")
+            input_code = st.text_input("アクセスコードを入力", type="password", placeholder="例: note購入後に表示されるコードを入力")
         with c_btn:
             st.write("")
             st.write("")
